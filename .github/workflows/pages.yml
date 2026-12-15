@@ -30,13 +30,13 @@ jobs:
           python-version: "3.x"
 
       - name: Mettre à jour les albums photos
-        run: python3 mettre-a-jour-albums.py
+        run: python3 site-nounou-dydy/mettre-a-jour-albums.py
 
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: site-nounou-dydy
 
       - id: deployment
         uses: actions/deploy-pages@v4
