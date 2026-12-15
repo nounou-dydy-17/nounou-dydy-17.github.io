@@ -1,0 +1,19 @@
+AJOUTER DES PHOTOS DE SORTIES
+=============================
+1. Dans le dossier "photos", créez un dossier par sortie. Nommez-le :
+      AAAA-MM-JJ Nom de la sortie        ex. : 2026-12-20 Marché de Noël
+   (la date sert à classer les albums, le plus récent en premier)
+2. Déposez-y les photos (.jpg, .png, .webp).
+3. Envoyez le dossier "photos" sur votre hébergement.
+
+- Hébergement avec PHP (OVH, o2switch, Hostinger...) : l'album apparaît tout seul (albums.php).
+- Hébergement sans PHP (GitHub Pages, Netlify...) : lancez d'abord "mettre-a-jour-albums.py"
+  (Python), qui met à jour albums-data.js, puis envoyez les fichiers.
+
+Conseil : réduisez les photos (environ 1600 px de large) pour que le site reste rapide.
+Pensez à l'accord écrit des parents avant de publier des photos où l'on reconnaît leur enfant.
+
+MISE EN LIGNE AUTOMATIQUE (GitHub + Netlify)
+============================================
+Le fichier netlify.toml fait mettre à jour les albums par Netlify à chaque envoi :
+il suffit d'ajouter les dossiers de photos dans le dépôt GitHub (bouton "Add file" > "Upload files").

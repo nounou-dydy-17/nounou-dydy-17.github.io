@@ -1,0 +1,5 @@
+# Netlify exécute cette commande à chaque mise en ligne :
+# elle relit le dossier "photos" et met à jour les albums toute seule.
+[build]
+  command = "python3 mettre-a-jour-albums.py"
+  publish = "."
